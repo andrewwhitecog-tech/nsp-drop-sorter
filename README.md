@@ -21,3 +21,11 @@ python -m nsp_drop_sorter.sorter undo sort_receipt.json
 ```
 
 *Built by [NorthStar Prime](https://northstarprime.net/software/) · MIT License · AI-assisted engineering; automated test suite verified on Windows.*
+
+## Quick Install on Windows via Scoop
+
+```powershell
+scoop bucket add northstarprime https://github.com/andrewwhitecog-tech/scoop-northstarprime
+scoop install nsp-drop-sorter
+drop-sorter --help
+```
